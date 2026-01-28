@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Daily Water Intake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h1 class="title">Daily Water Intake</h1>
+    <p class="subtitle">Calculate how much water your body needs every day</p>
+
+    <input type="number" id="weight" placeholder="Weight (kg)">
+    <input type="number" id="height" placeholder="Height (cm)">
+
+    <select id="activity">
+        <option value="">Select Activity Level</option>
+        <option value="light">Light Activity</option>
+        <option value="medium">Medium Activity</option>
+        <option value="heavy">Heavy Activity</option>
+    </select>
+
+    <button onclick="calculateWater()">Check Daily Intake</button>
+
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
